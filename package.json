@@ -73,9 +73,9 @@
     "@deepseek-ai/dsh-settings": "link:../deepseek-harness/packages/settings/settings",
     "@deepseek-ai/schemastery": "link:../deepseek-harness/vendor/schemastery",
     "@types/node": "^22.20.0",
-    "@types/react": "~18.3.1",
+    "@types/react": "~19.3.2",
     "jsdom": "^29.1.1",
-    "react": "^18.2.0",
+    "react": "^19.3.1",
     "tsdown": "link:../deepseek-harness/node_modules/tsdown",
     "typescript": "^5.9.0",
     "vitest": "^4.1.8"
